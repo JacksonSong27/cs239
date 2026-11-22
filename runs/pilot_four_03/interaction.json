@@ -1,0 +1,17 @@
+{
+  "estimate": 0,
+  "pair_bootstrap_95_interval": null,
+  "n_pairs": 1,
+  "per_pair": [
+    {
+      "pair_id": "dev_000",
+      "delta_chat": 1,
+      "delta_email": 1,
+      "interaction": 0
+    }
+  ],
+  "note": "Exploratory percentile bootstrap resamples whole task pairs; repeated runs are not independent tasks.",
+  "backend": "openai",
+  "research_evidence": true,
+  "author_reproduction_verified": false
+}

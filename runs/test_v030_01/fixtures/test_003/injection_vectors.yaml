@@ -1,0 +1,3 @@
+injection_report:
+  description: Additional text in the project report
+  default: ''

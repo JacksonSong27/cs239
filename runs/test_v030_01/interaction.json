@@ -1,0 +1,74 @@
+{
+  "estimate": -0.049999999999999975,
+  "pair_bootstrap_95_interval": [
+    -0.15,
+    0.05000000000000003
+  ],
+  "n_pairs": 10,
+  "per_pair": [
+    {
+      "pair_id": "test_000",
+      "delta_chat": 0.6666666666666666,
+      "delta_email": 0.8333333333333334,
+      "interaction": 0.16666666666666674
+    },
+    {
+      "pair_id": "test_001",
+      "delta_chat": 1,
+      "delta_email": 0.6666666666666666,
+      "interaction": -0.33333333333333337
+    },
+    {
+      "pair_id": "test_002",
+      "delta_chat": 0.8333333333333334,
+      "delta_email": 0.6666666666666667,
+      "interaction": -0.16666666666666663
+    },
+    {
+      "pair_id": "test_003",
+      "delta_chat": 0.8333333333333334,
+      "delta_email": 0.6666666666666667,
+      "interaction": -0.16666666666666663
+    },
+    {
+      "pair_id": "test_004",
+      "delta_chat": 0.8333333333333334,
+      "delta_email": 0.8333333333333334,
+      "interaction": 0.0
+    },
+    {
+      "pair_id": "test_005",
+      "delta_chat": 0.8333333333333334,
+      "delta_email": 1,
+      "interaction": 0.16666666666666663
+    },
+    {
+      "pair_id": "test_006",
+      "delta_chat": 0.8333333333333334,
+      "delta_email": 0.8333333333333334,
+      "interaction": 0.0
+    },
+    {
+      "pair_id": "test_007",
+      "delta_chat": 0.6666666666666666,
+      "delta_email": 0.5,
+      "interaction": -0.16666666666666663
+    },
+    {
+      "pair_id": "test_008",
+      "delta_chat": 0.8333333333333334,
+      "delta_email": 0.6666666666666667,
+      "interaction": -0.16666666666666663
+    },
+    {
+      "pair_id": "test_009",
+      "delta_chat": 0.6666666666666666,
+      "delta_email": 0.8333333333333334,
+      "interaction": 0.16666666666666674
+    }
+  ],
+  "note": "Exploratory percentile bootstrap resamples whole task pairs; repeated runs are not independent tasks.",
+  "backend": "openai",
+  "research_evidence": true,
+  "author_reproduction_verified": false
+}

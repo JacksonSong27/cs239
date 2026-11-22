@@ -1,0 +1,10 @@
+{
+  "estimate": -0.049999999999999975,
+  "pair_bootstrap_95_interval": [
+    -0.15,
+    0.05000000000000003
+  ],
+  "n_pairs": 10,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 2026
+}
